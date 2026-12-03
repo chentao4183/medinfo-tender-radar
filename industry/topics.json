@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "key": "company",
+      "name": "供应商",
+      "blurb": "按供应商追踪公开招采公告、中标结果、区域项目和履约进展。"
+    },
+    {
+      "key": "field",
+      "name": "项目主题",
+      "blurb": "按采购标的和业务场景聚合项目，包括内镜洗消、追溯软件和维保服务。"
+    },
+    {
+      "key": "genre",
+      "name": "公告阶段",
+      "blurb": "按意向、采购、变更、结果和合同阶段查看公开项目事件。"
+    }
+  ],
+  "topics": [
+    {"slug":"demo-wash","name":"示例洗消","group":"company","entityId":"demo-wash","aliases":["示例洗消","DemoWash"],"definition":"示例洗消在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-steri","name":"演示灭菌","group":"company","entityId":"demo-steri","aliases":["演示灭菌","DemoSteri"],"definition":"演示灭菌在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-trace","name":"示例追溯","group":"company","entityId":"demo-trace","aliases":["示例追溯","DemoTrace"],"definition":"示例追溯在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-cssd","name":"演示消毒供应","group":"company","entityId":"demo-cssd","aliases":["演示消毒供应","DemoCSSD"],"definition":"演示消毒供应在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-endo","name":"示例内镜","group":"company","entityId":"demo-endo","aliases":["示例内镜","DemoEndo"],"definition":"示例内镜在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-maint","name":"演示维保","group":"company","entityId":"demo-maint","aliases":["演示维保","DemoMaint"],"definition":"演示维保在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-agent","name":"示例代理","group":"company","entityId":"demo-agent","aliases":["示例代理","DemoAgent"],"definition":"示例代理在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"demo-group","name":"演示集成","group":"company","entityId":"demo-group","aliases":["演示集成","DemoGroup"],"definition":"演示集成在公开招采项目中的采购公告、中标结果、项目交付和供应商竞争信息。"},
+    {"slug":"endoscope-traceability","name":"内镜洗消追溯","group":"field","tags":["内镜洗消追溯"],"definition":"与内镜清洗、消毒、质量追溯、流程记录和相关项目建设有关的公开招采公告。"},
+    {"slug":"cssd","name":"消毒供应中心","group":"field","tags":["消毒供应中心"],"definition":"与消毒供应中心设备、改造、软件和服务采购有关的公开项目。"},
+    {"slug":"traceability-software","name":"追溯软件","group":"field","tags":["追溯软件"],"definition":"与内镜或消毒供应质量追溯软件、接口、部署和维保有关的公开项目。"},
+    {"slug":"maintenance","name":"维保服务","group":"field","tags":["维保服务"],"definition":"与设备维保、软件服务、升级和持续支持有关的公开采购项目。"},
+    {"slug":"hospital-project","name":"医院项目","group":"field","tags":["医院项目"],"definition":"公开来源中可以确认采购单位和项目范围的医院招采事件。"},
+    {"slug":"intention","name":"意向 / 调研","group":"genre","tags":["意向/调研"],"definition":"采购意向、市场调研、需求征集和论证邀请等前期机会信号。"},
+    {"slug":"procurement","name":"采购公告","group":"genre","tags":["采购公告"],"definition":"招标、谈判、磋商、询价和单一来源等正式采购公告。"},
+    {"slug":"correction","name":"变更 / 终止","group":"genre","tags":["变更/终止"],"definition":"澄清、更正、延期、废标、流标、终止和重新采购事件。"},
+    {"slug":"award","name":"中标 / 成交","group":"genre","tags":["中标/成交"],"definition":"中标、成交、候选人公示、结果更正和公开合同事件。"}
+  ]
+}

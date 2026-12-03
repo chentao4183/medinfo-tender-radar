@@ -1,0 +1,14 @@
+MedInfo / 招投标雷达
+Copyright (c) 2026 MedInfo project. The code is licensed under the MIT License (LICENSE).
+
+This is an independent personal open-source project. The repository does not include production
+databases, credentials, browser sessions, private source lists or operational records.
+
+This repository also contains third-party material under its own terms:
+
+- assets/og-fonts/: Noto Sans SC, SIL Open Font License 1.1 (assets/og-fonts/LICENSE).
+- Dependency license inventory: docs/dependency-licenses.md.
+
+The examples under docs/examples/sources/ are synthetic fixtures. Any deployer who configures real
+sources must review the publisher's terms and obtain any required permission before fetching, caching,
+displaying or redistributing source material.

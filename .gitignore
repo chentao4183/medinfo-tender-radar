@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.cache/
+.DS_Store
+.data/
+
+# Web production build
+apps/web/build/
+apps/web/.react-router/
+
+# Font package unpacked to regenerate the report nameplates (docs/customize.md)
+package/
+fontsource-noto-sans-sc-*.tgz
+
+# production backup remnants (kept on disk, not in repo)
+docker-compose.yml.bak
+*.bak_catbug_*
+industry/sources.json.bak
+nameplates.bak_*
+
+# Local production snapshots and fetched media caches are never source assets.
+data_src/
+.industry_bak_*/
+
+# runtime data (app writes here: ogcache, feedback screenshots)
+data/
+medinfo-*.memory-card.json

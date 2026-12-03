@@ -1,0 +1,8 @@
+{
+  "name": "@medinfo/industry",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*": "./*.ts"
+  }
+}

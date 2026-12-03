@@ -1,0 +1,3 @@
+-- NOTE: the migration runner creates schema tender before applying this migration family.
+-- The events.logical_event_id backfill remains an ops prerequisite:
+--   psql: UPDATE tender.events SET logical_event_id = gen_random_uuid() WHERE logical_event_id IS NULL;

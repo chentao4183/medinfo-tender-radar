@@ -1,0 +1,12 @@
+{
+  "name": "@medinfo/contracts",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@medinfo/industry": "*",
+    "@medinfo/site": "*"
+  }
+}

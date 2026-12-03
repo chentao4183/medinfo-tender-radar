@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /api/tender/
+Allow: /api/mcp
+Disallow: /api/
+Disallow: /admin/
+Disallow: /starred
+Disallow: /feedback
+
+Sitemap: {{siteUrl}}/sitemap.xml
